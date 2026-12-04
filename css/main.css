@@ -399,7 +399,7 @@ blockquote p {
 .section_timeline {
   width: 100vw;
   background: linear-gradient(90deg, rgba(18, 31, 54, 0.97) 0%, rgba(18, 31, 54, 0.94) 48%, rgba(18, 31, 54, 0.55) 100%), url("../images/location.png") center center/cover no-repeat;
-  padding: 12rem 0;
+  padding: 12rem 0 50rem 0;
   overflow-x: hidden;
 }
 .section_timeline .timeline {
