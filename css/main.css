@@ -688,6 +688,7 @@ blockquote p {
   }
 }
 @media only screen and (max-width: 600px) {
+  .html{font-size:70%;}
   .brand-mark {
     display: none !important;
   }
