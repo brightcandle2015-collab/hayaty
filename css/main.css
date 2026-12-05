@@ -696,6 +696,7 @@ blockquote p {
   }
   .hero {
     min-height: 680px;
+    hieght:auto;
   }
   .hero-grid {
     height: 594px;
